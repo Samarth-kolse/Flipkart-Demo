@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart</title>
+    <link rel="stylesheet" href="flipkart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="main-container">
+        <nav class="nav">
+            <div class="container">
+                <div class="nav-bar">
+                    <div class="left-content">
+                        <div id="flipkart-btn"><img class="nav-icon"
+                                src="https://rukminim2.flixcart.com/fk-p-flap/52/44/image/d2ecfddf891a3922.png?q=60"
+                                alt="">
+                            Flipkart</div>
+                        <div id="travel-btn"><img class="nav-icon"
+                                src="https://rukminim2.flixcart.com/fk-p-flap/58/44/image/7ab4040af860941d.png?q=60"
+                                alt="">Travel</div>
+                    </div>
+                    <div class="right-content">
+                        <div id="location"><i class="fa-solid fa-location-dot"></i> Location not set </div>
+                        <div id="select-add"> Select delivery Location ></div>
+                    </div>
+                </div>
+            </div>
+            <header class="header">
+                <div class="search-bar">
+                    <div class="search-btn"><button id="s-btn"><i class="fa-brands fa-sistrix fa-2xl"></i></button>
+                    </div>
+                    <div class="search-input"><input id="s-input" type="text" name=""
+                            placeholder="Search for Products, Brands and More"></div>
+                </div>
+                <div class="other">
+                    <div class="login"><img id="login-logo"
+                            src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/profile-6bae67.svg"
+                            alt="">
+                        <select name="Login" id="login-op">
+                            <option value=""> Login</option>
+                            <option>
+
+                            </option>
+                        </select>
+                    </div>
+                    <div class="more">
+                        <select name="more" id="more">
+                            <option value="">More</option>
+                        </select>
+
+                    </div>
+                    <div class="cart">
+                        <img id="cart-logo"
+                            src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_cart_v4-6ac9a8.svg"
+                            alt="">
+                        <span id="cart-op">Cart</span>
+                    </div>
+                </div>
+            </header>
+            <div class="category-bar">
+                <div class="categories">
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/all.svg" alt="">
+                        <span class="cate-name">For You</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/fashion.svg"
+                            alt="">
+                        <span class="cate-name">Fashion</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/mobiles.svg"
+                            alt="">
+                        <span class="cate-name">Mobiles</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/beauty.svg"
+                            alt="">
+                        <span class="cate-name">Beauty</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/electronics.svg"
+                            alt="">
+                        <span class="cate-name">Electronics</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/home-final.svg"
+                            alt="" width="32px" height="32px">
+                        <span class="cate-name">Home</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/tv.svg" alt="">
+                        <span class="cate-name">Appliances</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/toy.svg" alt="">
+                        <span class="cate-name">Toys, ba..</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/food.svg" alt="">
+                        <span class="cate-name">Food & H..</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/auto-acc.svg"
+                            alt="">
+                        <span class="cate-name">Auto Acc..</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/auto-new.svg"
+                            alt="">
+                        <span class="cate-name">2 Wheelers</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/sport.svg"
+                            alt="">
+                        <span class="cate-name">Sports & ..</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/books.svg"
+                            alt="">
+                        <span class="cate-name">Books & ..</span>
+                    </div>
+                    <div class="category">
+                        <img src="https://static-assets-web.flixcart.com/apex-static/images/svgs/L1Nav/furniture.svg"
+                            alt="">
+                        <span class="cate-name">Furniture</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <main >
+            <div class="block">
+                <div class="banner">
+                    <img class="banner"
+                        src="https://rukminim1.flixcart.com/fk-p-flap/3200/1560/image/2278a26e7a3719ec.png?q=60">
+                </div>
+                <div class="banner">
+                    <img class="banner"
+                        src="https://rukminim1.flixcart.com/fk-p-flap/3200/1560/image/f2a125cd24b562d9.jpg?q=60">
+                </div>
+                <div class="banner">
+                    <img class="banner"
+                        src="https://rukminim1.flixcart.com/fk-p-flap/3200/1560/image/052ab1594c9c31a3.jpg?q=60">
+                </div>
+            </div>
+            <div class="new">
+                <span id="pop">Popular Nearby</span>
+                <div class="popular">
+                    <img class="popular"
+                        src="https://rukminim2.flixcart.com/fk-p-flap/760/1020/image/11fde964a494372d.png?q=60">
+                    <img class="popular"
+                        src="https://rukminim2.flixcart.com/fk-p-flap/760/1020/image/dae31d97d723c4c6.png?q=60">
+                    <img class="popular"
+                        src="https://rukminim2.flixcart.com/fk-p-flap/760/1020/image/3ad4744a8e18cec2.png?q=60">
+                    <img class="popular"
+                        src="https://rukminim1.flixcart.com/fk-p-flap/760/1020/image/d078676ea97399f8.png?q=60">
+                </div>
+            </div>
+            <div class="four">
+                <span id="Spot">Spotlight</span>
+                <div class="brands">
+                    <img class="brands"
+                        src="https://rukminim1.flixcart.com/fk-p-flap/760/1020/image/49e1f7a45754291a.png?q=60">
+                    <img class="brands"
+                        src="https://rukminim1.flixcart.com/fk-p-flap/760/1020/image/714a614faa88bde8.png?q=60">
+                    <img class="brands"
+                        src="https://rukminim1.flixcart.com/fk-p-flap/760/1020/image/0cdec008da0760c9.png?q=60">
+                    <img class="brands"
+                        src="https://rukminim1.flixcart.com/fk-p-flap/760/1020/image/91f912abbea7a1c9.png?q=60">
+                    <img class="brands"
+                        src="https://rukminim1.flixcart.com/fk-p-flap/760/1020/image/910a3bf59ca5bca7.png?q=60">
+                </div>
+            </div>
+        </main>
+        <footer class="footer">
+            <div class="first-foot">
+                <div class="about">
+                    <div class="about-head">ABOUT</div><br>
+                    <a href="">Contact us</a>
+                    <a href="">About Us</a>
+                    <a href="">Careers</a>
+                    <a href="">Flipkart Stories</a>
+                    <a href="">Press</a>
+                    <a href="">Corporate Information</a>
+                </div>
+                <div class="about">
+                    <div class="about-head">GROUP-COMPANIES</div><br>
+                    <a href="">Myntra</a>
+                    <a href="">Cleartrip</a>
+                    <a href="">Shopsy</a>
+                </div>
+                <div class="about">
+                    <div class="about-head">HELP</div><br>
+                    <a href="">Payements</a>
+                    <a href="">Shipping</a>
+                    <a href="">Cancellation & Returns</a>
+                    <a href="">FAQ</a>
+                </div>
+                <div class="about">
+                    <div class="about-head">CONSUMER-POLICY</div><br>
+                    <a href="">Cancellations & Returns</a>
+                    <a href="">Terms of Use</a>
+                    <a href="">Security</a>
+                    <a href="">Privacy</a>
+                    <a href="">Sitemap</a>
+                    <a href="">Grievance Redressal</a>
+                    <a href="">EPR Compliance</a>
+                    <a href="">FSSAI Food Safety Connect App</a>
+                </div>
+                <div class="about" >
+                    <div class="about-head">Mail Us:</div><br>
+                    <div id="mail">
+                      <p>
+                        Flipkart Internet Private Limited,
+                        Buildings Alyssa, Begonia &
+                        Clove Embassy Tech Village,
+                        Outer Ring Road, Devarabeesanahalli 
+                        Village, Bengaluru, 560103,
+                        Karnataka, India
+                      </p>
+                    </div>
+                    <div class="about-head">Social:</div>
+                    <div class="contact-logo">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjUiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNSAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyLjkzMzEgMjFDMTcuOTAzNyAyMSAyMS45MzMxIDE2Ljk3MDYgMjEuOTMzMSAxMkMyMS45MzMxIDcuMDI5NDQgMTcuOTAzNyAzIDEyLjkzMzEgM0M3Ljk2MjU0IDMgMy45MzMxMSA3LjAyOTQ0IDMuOTMzMTEgMTJDMy45MzMxMSAxNi45NzA2IDcuOTYyNTQgMjEgMTIuOTMzMSAyMVoiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTE2LjY4MzEgOC4yNUgxNS4xODMxQzE0LjU4NjQgOC4yNSAxNC4wMTQxIDguNDg3MDUgMTMuNTkyMSA4LjkwOTAxQzEzLjE3MDIgOS4zMzA5NyAxMi45MzMxIDkuOTAzMjYgMTIuOTMzMSAxMC41VjIxIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjxwYXRoIGQ9Ik05LjkzMzExIDEzLjVIMTUuOTMzMSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K"
+                            alt="">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzE4M18yMCkiPgo8cGF0aCBkPSJNMTMuNTQzNiAxMC42MTc5TDIwLjA5NzEgM0gxOC41NDQxTDEyLjg1MzcgOS42MTQ0OEw4LjMwODg3IDNIMy4wNjY4OUw5LjkzOTY0IDEzLjAwMjNMMy4wNjY4OSAyMC45OTA4SDQuNjE5OTRMMTAuNjI5MSAxNC4wMDU2TDE1LjQyODggMjAuOTkwOEgyMC42NzA4TDEzLjU0MzIgMTAuNjE3OUgxMy41NDM2Wk0xMS40MTY1IDEzLjA5MDRMMTAuNzIwMiAxMi4wOTQ0TDUuMTc5NTMgNC4xNjkxMUg3LjU2NDkxTDEyLjAzNjMgMTAuNTY1MUwxMi43MzI2IDExLjU2MTFMMTguNTQ0OCAxOS44NzQ4SDE2LjE1OTVMMTEuNDE2NSAxMy4wOTA4VjEzLjA5MDRaIiBmaWxsPSJ3aGl0ZSIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzE4M18yMCI+CjxyZWN0IHg9IjMuMDY2ODkiIHk9IjMiIHdpZHRoPSIxNy42MDM5IiBoZWlnaHQ9IjE4IiByeD0iMC4yIiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo="
+                            alt="">
+                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/YoutubeLogo-958b78.svg"
+                            alt="">
+                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/InstagramLogo-854a2c.svg"
+                            alt="" width="20px" height="20px">
+                    </div>
+                </div>
+
+            </div>
+            <div class="second-foot">
+                <div class="cards">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/sell-image-0489fc.svg"
+                        alt="">
+                    <span>Become Seller</span>
+                </div>
+                <div class="cards">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/advertise-image-e4b62a.svg"
+                        alt="">
+                    <span>Advertise</span>
+                </div>
+                <div class="cards">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/gift-cards-image-6947a9.svg"
+                        alt="">
+                    <span>Gift Cards</span>
+                </div>
+                <div class="cards">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/help-centre-image-b9e23c.svg"
+                        alt="">
+                    <span>Help Center</span>
+                </div>
+                <div class="cards">
+                    <span>&copy 2007-2026 FLipkart </span>
+                </div>
+                <div class="cards" style="width: 337px;">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/payment-method-69e7ec.svg"
+                        alt="">
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
